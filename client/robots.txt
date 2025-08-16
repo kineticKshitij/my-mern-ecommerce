@@ -1,0 +1,8 @@
+# robots.txt for MERN E‑commerce demo app
+# Edit before deploying to production. This file allows all crawlers by default.
+
+User-agent: *
+Disallow:
+
+# If you generate a sitemap, update the path below
+Sitemap: /sitemap.xml
